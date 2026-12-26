@@ -2,6 +2,7 @@ package online
 
 import (
 	"net"
+	"strings"
 	"testing"
 )
 
@@ -69,7 +70,7 @@ func TestCodeLowercase(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	addrLower, err := CodeToAddr(code)
+	addrLower, err := CodeToAddr(strings.ToLower(code))
 	if err != nil {
 		t.Fatal(err)
 	}
